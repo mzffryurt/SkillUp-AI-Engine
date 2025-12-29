@@ -1,0 +1,5 @@
+{
+  "name": "SkillUp AI Engine",
+  "description": "A personalized micro-learning recommendation engine powered by Gemini, designed for Management Information Systems and CLTV optimization.",
+  "requestFramePermissions": []
+}
